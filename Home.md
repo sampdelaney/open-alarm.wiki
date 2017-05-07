@@ -11,3 +11,6 @@ I wondered however, how easy it would be to develop an alarm system from scratch
 
 # One Simple Objective
 Develop an open-source alarm system that remotely senses the security state of the home, and alerts the homeowner, wherever they may be in the world up its change.
+
+# References
+* [nRF24L01+ Product Specification](https://www.nordicsemi.com/eng/content/download/2726/34069/file/nRF24L01P_Product_Specification_1_0.pdf)
