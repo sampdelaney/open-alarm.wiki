@@ -10,6 +10,7 @@ Measurements were made using a basic multi-meter whilst the Arduino was powered 
 | Arduino Pro Mini with RF24 | 22 | 172 | 7 |
 | Arduino Pro Mini Sleep | 2.2 | 1727 | 71 |
 | Arduino Pro Mini Awake | 8 | 475 | 19 |
+| Arduino Pro Mini Sleep (Low-Power Lib) | 1.44 | 2430 | 101 |
 
 # References
 [ARDUINO LOW POWER - HOW TO RUN ATMEGA328P FOR A YEAR ON COIN CELL BATTERY](http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/)
